@@ -4,7 +4,7 @@ import logging
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 from aiogram.types import FSInputFile
-from gtts import gTTS
+
 from ovoz_fayl import ovoz
 # Xatoliklarni terminalda ko'rish uchun loglarni yoqamiz
 logging.basicConfig(level=logging.INFO)
